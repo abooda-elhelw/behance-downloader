@@ -75,6 +75,8 @@ public class MainActivity extends Activity {
         web.setWebViewClient(new WebViewClient() {
             @Override
             public void onPageFinished(WebView view, String url) {
+                // A fresh page (including Behance's own check page clearing itself) gets a fresh window.
+                rounds = 0;
                 ui.postDelayed(collect, 2000);
             }
         });
@@ -210,7 +212,7 @@ public class MainActivity extends Activity {
                         return;
                     }
                     rounds++;
-                    if (rounds < 4) {
+                    if (rounds < 5) {
                         ui.postDelayed(collect, 2500);
                     } else {
                         directFetch();
