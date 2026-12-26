@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">تحميل صور بيهانس</string>
+    <string name="subtitle">الصق رابط مشروع من بيهانس، والتطبيق ينزّل كل صوره بأعلى جودة.</string>
+    <string name="hint_url">https://www.behance.net/gallery/…</string>
+    <string name="paste">لصق</string>
+    <string name="download">تحميل</string>
+    <string name="open_last">افتح آخر صورة</string>
+    <string name="status_idle">جاهز.</string>
+</resources>
